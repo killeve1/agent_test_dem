@@ -4057,6 +4057,14 @@
       "price": 83.08,
       "confidence": null,
       "reasoning": "Recent news of a Saudi East-West pipeline attack (Nov 9) is a potential supply disruption, but price action over the past 3 days shows the market has already priced in modest upside, with CL futures retreating from a recent high of $84.65 to $82.8. Additional reports (Nov 25) indicate supply glut concerns are offsetting disruption fears, suggesting limited upside. Confidence in a profitable entry is below the 0.65 threshold, so the prudent decision is to stay flat."
+    },
+    {
+      "timestamp": "2026-11-29T05:41:15.387026+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 83.08,
+      "confidence": null,
+      "reasoning": "Current headlines show ongoing Strait of Hormuz tensions but oil prices have been falling (WTI ~$80.7, CL=F $82.8) and supply indicators (higher inventories, increased Gulf exports) dominate. The price move appears already priced in; there is no clear asymmetric upside. Confidence in a bullish entry is below the 0.65 threshold, so we stay flat."
     }
   ],
   "last_trade_at": "2026-11-27T23:31:05.337017+05:30",
