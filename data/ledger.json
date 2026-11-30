@@ -4137,6 +4137,14 @@
       "price": 83.63,
       "confidence": null,
       "reasoning": "Current headlines show OPEC+ deadlocked with Iraq demanding higher quotas, implying potential future supply increase (bearish). Houthis' attack on Saudi gas facilities does not directly affect crude supply. Price action over the last day is modestly down (current $83.73, -0.56% intraday) and appears already priced in. No clear bullish supply disruption is present, and confidence in a long entry would be below the required 0.65. Maintaining cash aligns with the preservation-first mandate."
+    },
+    {
+      "timestamp": "2026-11-30T17:36:45.317383+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 83.17,
+      "confidence": null,
+      "reasoning": "Recent reports of a Houthi missile strike on Saudi Arabia's largest refinery have revived supply concerns, pushing crude up ~5% over the past five days. However, damage details remain unconfirmed and prices are already near recent highs (84.65). With uncertainty about the actual impact and potential for rapid reversal, confidence in a profitable entry is below the 0.65 threshold, so the prudent choice is to stay flat."
     }
   ],
   "last_trade_at": "2026-11-27T23:31:05.337017+05:30",
