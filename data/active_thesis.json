@@ -1,11 +1,11 @@
 {
   "active": true,
-  "catalyst": "Attacks on tankers in the Strait of Hormuz and Saudi refinery infrastructure (Jazan, Ras Tanura) creating immediate supply disruption risk",
+  "catalyst": "Attacks on tankers in the Strait of Hormuz and Saudi refinery infrastructure (Jazan, Ras Tanura) persisting",
   "invalidation_criteria": "OPEC+ announces increased output that offsets the disruption, or confirmed cessation of attacks with shipping resuming, causing WTI to fall below $80",
-  "monitoring_horizon": "Next 7-10 days, especially the OPEC+ meeting on Nov 30 and any further incident reports",
+  "monitoring_horizon": "Next 7-10 days, especially any further incident reports and OPEC+ policy signals",
   "entered_at": "2026-11-30T23:34:51.944169+05:30",
   "price_at_entry": 83.54,
-  "last_updated": "2026-12-01T11:39:09.377194+05:30",
+  "last_updated": "2026-12-01T14:34:41.766006+05:30",
   "notes": [
     {
       "timestamp": "2026-11-30T23:34:51.944178+05:30",
@@ -36,6 +36,12 @@
       "action": "add",
       "price": 83.64,
       "note": "Thesis remains intact and strengthened: attacks ongoing, OPEC+ deferred output increase, price > $80."
+    },
+    {
+      "timestamp": "2026-12-01T14:34:41.765995+05:30",
+      "action": "add",
+      "price": 83.55,
+      "note": "Thesis remains intact and strengthened: attacks ongoing, OPEC+ output unchanged, price stable above $80."
     }
   ]
 }

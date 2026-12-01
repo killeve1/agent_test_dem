@@ -1,9 +1,9 @@
 {
-  "cash": 56830.00000000006,
-  "position_contracts": 2,
-  "avg_entry_price": 83.59,
-  "avg_confidence": 0.71,
-  "margin_held": 13600.0,
+  "cash": 50030.00000000006,
+  "position_contracts": 3,
+  "avg_entry_price": 83.57666666666667,
+  "avg_confidence": 0.7066666666666667,
+  "margin_held": 20400.0,
   "realized_pnl": -29569.999999999935,
   "trades": [
     {
@@ -4207,9 +4207,24 @@
         "risk_per_contract": 4787.1,
         "capped_by_max_position": false
       }
+    },
+    {
+      "timestamp": "2026-12-01T14:34:41.758233+05:30",
+      "action": "add",
+      "quantity": 1,
+      "price": 83.55,
+      "confidence": 0.7,
+      "reasoning": "Recent Reuters report confirms OPEC+ kept output unchanged, and latest news indicates attacks in the Strait of Hormuz continue, keeping supply risk high. WTI remains above $80 at $83.66, with no sign of price weakening, supporting a continued bullish bias.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 5909.4,
+        "stop_distance": 4.8321,
+        "risk_per_contract": 4832.1,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-01T11:39:09.374210+05:30",
+  "last_trade_at": "2026-12-01T14:34:41.758228+05:30",
   "day_start_date": "2026-12-01",
   "day_start_equity": 69610.00000000004
 }
