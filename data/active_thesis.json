@@ -5,7 +5,7 @@
   "monitoring_horizon": "Next 7-10 days, especially any further incident reports and OPEC+ policy signals",
   "entered_at": "2026-11-30T23:34:51.944169+05:30",
   "price_at_entry": 83.54,
-  "last_updated": "2026-12-02T05:30:46.727883+05:30",
+  "last_updated": "2026-12-02T08:41:21.748656+05:30",
   "notes": [
     {
       "timestamp": "2026-11-30T23:34:51.944178+05:30",
@@ -60,6 +60,12 @@
       "action": "hold",
       "price": 86.18,
       "note": "Thesis remains intact and strengthened: Persian Gulf shipping and pipeline disruption risks escalate with Iranian threats; WTI holds firmly above $86.00, well above the $80 invalidation level. Maintaining 4-contract long position."
+    },
+    {
+      "timestamp": "2026-12-02T08:41:21.748646+05:30",
+      "action": "hold",
+      "price": 86.63,
+      "note": "Thesis remains intact and strengthened; attacks persist, OPEC+ output unchanged, price firm above $86."
     }
   ]
 }
