@@ -5,7 +5,7 @@
   "monitoring_horizon": "Next 7-10 days, especially any further incident reports and OPEC+ policy signals",
   "entered_at": "2026-11-30T23:34:51.944169+05:30",
   "price_at_entry": 83.54,
-  "last_updated": "2026-12-03T23:34:56.301602+05:30",
+  "last_updated": "2026-12-04T05:38:04.804254+05:30",
   "notes": [
     {
       "timestamp": "2026-11-30T23:34:51.944178+05:30",
@@ -120,6 +120,12 @@
       "action": "hold",
       "price": 85.15,
       "note": "Thesis remains intact; attacks ongoing, OPEC+ output unchanged, price above $80 though modestly lower today."
+    },
+    {
+      "timestamp": "2026-12-04T05:38:04.804242+05:30",
+      "action": "hold",
+      "price": 84.41,
+      "note": "Thesis still intact; attacks persist, OPEC+ output steady, price above $80 (now $84.41). No invalidation criteria met."
     }
   ]
 }
