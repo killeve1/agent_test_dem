@@ -4528,6 +4528,14 @@
       "price": 83.06,
       "confidence": 0.3,
       "reasoning": "Crude oil is trading at $83.25 after declining from 5-day highs of $88.09. The market is under pressure following weak US employment data (-6,000 jobs vs +90,000 expected) and an EIA crude inventory build (+3.3M bbls). While ongoing Middle East geopolitical tensions and tanker incidents in the Strait of Hormuz provide underlying support, Gulf export flows remain resilient (>80% of prewar levels) and market momentum is dominated by demand concerns. There is no clear, unpriced asymmetric supply disruption catalyst. Capital preservation dictates remaining flat."
+    },
+    {
+      "timestamp": "2026-12-05T05:35:12.885677+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 83.07,
+      "confidence": null,
+      "reasoning": "Current headlines show renewed Strait of Hormuz incidents that lifted WTI to ~ $83.3, but price has already retreated to $83.07 and is down 0.5% on the day. No decisive OPEC policy change or lasting supply shock identified. The price move appears priced in, and confidence in a further upside exceeds 0.5 but is below the 0.65 threshold required for a trade. Therefore, staying flat is prudent."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
