@@ -4712,6 +4712,22 @@
       "price": 81.32,
       "confidence": null,
       "reasoning": "Recent reports of attacks on Gulf shipping and mines near the Strait of Hormuz have created short\u2011term price spikes, but price has already retreated from the recent high of $84.86 to $81.34 and the 5\u2011day downtrend suggests the market has largely priced in the disruption risk. Confidence in a further upside is below the required 0.65 threshold, so staying flat preserves capital while we monitor for clearer supply\u2011demand signals."
+    },
+    {
+      "timestamp": "2026-12-08T05:43:17.786869+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.02,
+      "confidence": 0.2,
+      "reasoning": "Portfolio is flat ($68,030 cash). WTI crude (CL=F) has experienced a sharp -6.87% sell-off over the 5-day period, currently pressing new period lows at $81.16/bbl amid heavy volume. Despite ongoing geopolitical skirmishes in the Persian Gulf and Red Sea (recent tanker strikes and Qatar LNG force majeure extensions), the physical oil market is actively fading supply-risk premiums. Key bearish fundamental drivers include: (1) Saudi Aramco slashing January OSPs to Asia to multi-decade lows to compete for market share, (2) IEA projections of a swift return to a global supply surplus as Middle East loadings normalize above 80%, and (3) EIA inventory builds and softening global demand sentiment. Without an unexpected, confirmed catastrophic supply outage or technical base formation, initiating a long position here would be catching a falling knife. Prioritizing capital preservation; staying in defensive cash."
+    },
+    {
+      "timestamp": "2026-12-08T05:46:54.292668+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.1,
+      "confidence": null,
+      "reasoning": "Current CL=F price is $81.08, down ~4% from recent highs. Recent headlines describe renewed tanker attacks in the Strait of Hormuz, which could be a supply risk, but price action suggests the market has already priced in earlier concerns and is now driven by demand/ inventory factors. Confidence in a clear asymmetric upside is below the required 0.65 threshold, so the prudent decision is to stay flat."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
