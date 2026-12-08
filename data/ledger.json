@@ -4744,6 +4744,14 @@
       "price": 81.35,
       "confidence": null,
       "reasoning": "Current WTI price is stable at $81.36 with no significant upward movement in the past day. Recent news of tanker attacks in the Strait of Hormuz is already priced in, as traders view supply as sufficient and Brent slipped below $90. No new supply\u2011demand disruption appears imminent, and confidence in a profitable long entry is below the 0.65 threshold. Maintaining cash preserves capital."
+    },
+    {
+      "timestamp": "2026-12-08T17:38:46.255398+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 82.35,
+      "confidence": null,
+      "reasoning": "Current CL=F price is $82.33, down 4.8% over the past 5 days and still below recent highs (~$87). Recent headlines mention ongoing tanker attacks in the Strait of Hormuz, which could support a risk premium, but price movement has been modest and the market appears to have already digested much of the uncertainty. No clear, high\u2011conviction disruption is evident, and confidence in a new long trade is below the required 0.65 threshold. Maintaining cash preserves capital while awaiting a more definitive supply shock."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
