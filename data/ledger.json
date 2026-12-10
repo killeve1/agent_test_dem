@@ -4840,6 +4840,22 @@
       "price": 82.04,
       "confidence": null,
       "reasoning": "Current CL=F price is $82.09, down 0.09% today within a narrow $1.78 range. Recent headlines report Houthi attacks on Saudi facilities and a pipeline outage claim, but markets have shown limited reaction and price remains stable, suggesting the risk is already priced in or the impact is uncertain. Confidence in a directional move exceeds the 0.65 threshold is low; therefore, staying flat preserves capital."
+    },
+    {
+      "timestamp": "2026-12-10T05:35:34.645446+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 82.31,
+      "confidence": 0.3,
+      "reasoning": "Crude oil is trading range-bound at $82.32 (-0.07% on the session, -1.85% over 5 days) between $80.80 support and $84.86 resistance. Geopolitical friction in the Strait of Hormuz and US trader outreach remain ongoing background factors that the market has largely absorbed, with previous intraday attempts to push above $83.30 fading. Furthermore, counterbalancing bearish inventory builds in US stockpiles and medium-term surplus projections by IEA/analysts limit upside momentum. With no acute unpriced supply disruption catalyst and late-session volume waning, capital preservation dictates remaining flat."
+    },
+    {
+      "timestamp": "2026-12-10T05:38:43.753977+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 82.31,
+      "confidence": null,
+      "reasoning": "Current CL=F price is $82.31, down ~1.8% over 5 days after earlier 5% spike from Middle East shipping attacks. Recent news shows mixed signals\u2014some ongoing Strait of Hormuz attacks but also rising US inventories and weakening demand, suggesting the supply disruption risk is already priced in. No clear new catalyst and confidence in a directional edge is below the 0.65 threshold, so we stay flat."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
