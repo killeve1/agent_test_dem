@@ -4888,6 +4888,14 @@
       "price": 82.18,
       "confidence": 0.3,
       "reasoning": "WTI crude is range-bound around $82.17, caught between chronic Middle East transit/shipping risks and bearish macro supply fundamentals (record US crude production at 13.9 mb/d, four consecutive weeks of US crude stock builds, and EIA STEO projecting global surplus into 2027). Without an acute physical supply outage or bullish demand shock to break overhead resistance at $82.65-$84.80, asymmetric upside is absent. Remaining flat in cash preserves capital."
+    },
+    {
+      "timestamp": "2026-12-10T20:34:55.169519+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 82.94,
+      "confidence": null,
+      "reasoning": "Current headlines indicate ongoing tanker attacks in the Strait of Hormuz and Iranian energy disruptions, suggesting a supply risk. However, CL futures are stable around $83 with no significant price move, and the risk of a rapid price spike has not yet materialized. Confidence in a profitable entry is below the 0.65 threshold, so we stay flat to preserve capital while monitoring further developments."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
