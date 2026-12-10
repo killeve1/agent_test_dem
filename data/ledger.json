@@ -4880,6 +4880,14 @@
       "price": 81.83,
       "confidence": null,
       "reasoning": "Current WTI price is around $81.7, down 0.4% intraday with no clear upward catalyst. Reuters reports oil drifting lower on a stronger dollar and ample supply outlook, while a recent China demand slump suggests bearish demand pressure. Earlier supply\u2011concern rally from tanker attacks appears to have been priced out. Confidence in a long entry is low (<0.65); thus remain flat."
+    },
+    {
+      "timestamp": "2026-12-10T17:31:49.131703+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 82.18,
+      "confidence": 0.3,
+      "reasoning": "WTI crude is range-bound around $82.17, caught between chronic Middle East transit/shipping risks and bearish macro supply fundamentals (record US crude production at 13.9 mb/d, four consecutive weeks of US crude stock builds, and EIA STEO projecting global surplus into 2027). Without an acute physical supply outage or bullish demand shock to break overhead resistance at $82.65-$84.80, asymmetric upside is absent. Remaining flat in cash preserves capital."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
