@@ -4952,6 +4952,14 @@
       "price": 77.3,
       "confidence": null,
       "reasoning": "Price has dropped ~8.5% over 5 days to $77.23, indicating bearish momentum. Recent news reports multiple tanker attacks in the Strait of Hormuz, but Goldman Sachs expects Gulf exports to remain near pre-war levels, suggesting limited supply impact. No new OPEC+ decision or clear demand shock emerges. Confidence in a profitable long entry is below the required 0.65, so the prudent action is to stay flat."
+    },
+    {
+      "timestamp": "2026-12-11T20:32:45.176405+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 76.27,
+      "confidence": 0.0,
+      "reasoning": "Crude oil (WTI) is experiencing a sustained and aggressive sell-off, down 9.53% over the 5-day period and down 4.23% on the session to $76.31 (hitting session lows near $76.02 on rising volume). Fundamental drivers are decisively bearish: Persian Gulf exports have rebounded strongly to ~25.2 mbpd in early December, overcoming recent Strait of Hormuz disruption fears; US commercial inventories showed broad builds (+2.4 mb crude vs +1.3 mb expected, and +4.4 mb gasoline); and diplomatic developments around potential Iran ceasefire prospects are actively eroding geopolitical risk premiums. Furthermore, forecasters continue to project an impending 2027 global supply surplus. In the absence of an asymmetric bullish physical supply disruption catalyst, entering a long position would constitute catching a falling knife against severe downward momentum. In line with the mandate of capital preservation first, the fund remains defensive and stays flat in cash."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
