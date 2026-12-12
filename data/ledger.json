@@ -5000,6 +5000,14 @@
       "price": 77.2,
       "confidence": 0.1,
       "reasoning": "Crude oil remains under persistent downward pressure (-8.79% over the past 5 sessions, currently consolidating around $76.95-$77.20 after dropping from highs near $84.86). Fundamental headwinds dominate: EIA reported a bearish +2.4M barrel crude build alongside a massive +4.4M barrel gasoline build, compounded by IEA/bank projections of global supply surpluses heading into 2027 and sluggish demand indicators. While Middle East tanker friction near Fujairah and minor North Dakota shut-ins (50k-100k bpd) offer sporadic headline support, they have failed to spark physical supply disruption or trend reversal. Capital preservation mandate dictates staying flat in cash rather than catching a falling knife against bearish inventory builds and macro headwinds."
+    },
+    {
+      "timestamp": "2026-12-12T14:34:17.384721+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 77.2,
+      "confidence": 0,
+      "reasoning": "Crude oil futures (CL=F) have dropped 8.79% over the past 5 sessions from $84.86 down to ~$77.00, finding temporary support near $75.68. Fundamental market drivers remain decidedly bearish to neutral: resilient Middle East exports are outweighing tanker shipping concerns, US commercial crude inventories have shown persistent builds, and macroeconomic headwinds (German industrial contraction, weak Chinese domestic demand, and tight central bank monetary policy) continue to suppress demand outlooks. With no confirmed supply disruptions or asymmetric bullish catalysts to justify initiating risk, capital preservation dictates maintaining 100% cash allocation."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
