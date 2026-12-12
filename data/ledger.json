@@ -4976,6 +4976,14 @@
       "price": 77.09,
       "confidence": null,
       "reasoning": "Recent market data shows crude futures down 8.5% over the past 5 days to $77.13, with no fresh supply\u2011demand shock. The only notable supply story (Saudi East\u2011West pipeline attack) occurred in September and has been largely resolved. OPEC+ has confirmed production targets remain unchanged. With no new catalyst and price already trending lower, confidence in an upside trade is below the 0.65 threshold, so the prudent decision is to stay flat."
+    },
+    {
+      "timestamp": "2026-12-12T05:36:07.304850+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 76.95,
+      "confidence": null,
+      "reasoning": "Current CL price $76.95 is down 2.9% today, trending lower after recent highs. News indicates ongoing Hormuz attacks but oil remains near two\u2011week lows as supply surplus expectations dominate: IEA forecasts a Q4 2026 surplus, OPEC+ holds output quotas, and Saudi Aramco cut Arab Light prices. No clear supply\u2011demand disruption that would drive upside, and bearish fundamentals outweigh risk. Confidence in a long entry is below the required 0.65, so we stay flat."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
