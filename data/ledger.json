@@ -5072,6 +5072,14 @@
       "price": 77.2,
       "confidence": 0.2,
       "reasoning": "Assessed crude oil market fundamentals and technicals: WTI is currently at $77.20, down 5.08% over the past 5 days from highs above $83.30. Bearish fundamentals dominate: recent EIA data showed a larger-than-expected crude build (+2.4M bbl vs +1.3M expected) alongside a massive gasoline inventory build (+4.4M bbl) and weak demand indicators. While Middle East tanker security risks and localized North Dakota Bakken well shut-ins (50k-100k bpd) provide episodic floor support, they are insufficient to offset broad supply surplus projections from non-OPEC producers and macroeconomic headwinds. There is no clear asymmetric upside catalyst to justify deploying risk into a long position. Portfolio remains flat in cash to prioritize capital preservation."
+    },
+    {
+      "timestamp": "2026-12-13T23:44:58.773295+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 77.2,
+      "confidence": null,
+      "reasoning": "Recent attacks on shipping in the Strait of Hormuz raise supply concerns, but analysts note oil flow remains >80% of pre-war levels and price impact is limited. Crude has already fallen 5% over 5 days to $77.2, suggesting the risk premium may be priced in. Confidence in a clear upside is below the 0.65 threshold, so staying flat aligns with the capital preservation mandate."
     }
   ],
   "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
