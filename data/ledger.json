@@ -1,9 +1,9 @@
 {
-  "cash": 68030.00000000012,
-  "position_contracts": 0,
-  "avg_entry_price": 0.0,
-  "avg_confidence": 0.0,
-  "margin_held": 0.0,
+  "cash": 61230.00000000012,
+  "position_contracts": 1,
+  "avg_entry_price": 75.86,
+  "avg_confidence": 0.68,
+  "margin_held": 6800.0,
   "realized_pnl": -31969.999999999884,
   "trades": [
     {
@@ -5216,9 +5216,24 @@
       "price": 75.84,
       "confidence": null,
       "reasoning": "Current CL=F price is $75.83, down ~7.6% over 5 days, near 5\u2011day low. News cites ongoing Middle\u2011East tanker attacks (supporting price) but also strong oversupply expectations and weak demand, with inventory builds. The mixed signals suggest the upside from supply disruptions is already largely priced in and demand weakness dominates, so confidence in a new long is below 0.65. Staying flat preserves capital."
+    },
+    {
+      "timestamp": "2026-12-16T05:33:42.391606+05:30",
+      "action": "open_long",
+      "quantity": 1,
+      "price": 75.86,
+      "confidence": 0.68,
+      "reasoning": "Price has slipped 2.7% today to $75.88, near the 1\u2011day low of $75.57, while a surprising draw of 1.4M barrels from US crude stocks and ambiguous OPEC+ guidance suggest tighter supply. The move appears under\u2011priced relative to the bullish fundamentals, presenting asymmetric upside.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 5551.25,
+        "stop_distance": 4.5781,
+        "risk_per_contract": 4578.15,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-04T08:30:56.006698+05:30",
+  "last_trade_at": "2026-12-16T05:33:42.391599+05:30",
   "day_start_date": "2026-12-16",
   "day_start_equity": 68030.00000000012
 }

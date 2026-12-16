@@ -1,10 +1,17 @@
 {
-  "active": false,
-  "catalyst": null,
-  "invalidation_criteria": null,
-  "monitoring_horizon": null,
-  "entered_at": null,
-  "price_at_entry": null,
-  "last_updated": null,
-  "notes": []
+  "active": true,
+  "catalyst": "Unexpected US crude inventory draw (API) of -1.432M barrels and OPEC+ meeting without clear 2027 production guidance, indicating potential supply constraint",
+  "invalidation_criteria": "API/EIA reports a build in US crude inventories next week or OPEC+ announces increased production quotas; or CL=F closes below $70",
+  "monitoring_horizon": "API/EIA weekly inventory report (Dec 18) and OPEC+ meeting outcome (within next 14 days)",
+  "entered_at": "2026-12-16T05:33:42.397385+05:30",
+  "price_at_entry": 75.86,
+  "last_updated": "2026-12-16T05:33:42.397385+05:30",
+  "notes": [
+    {
+      "timestamp": "2026-12-16T05:33:42.397400+05:30",
+      "action": "open_long",
+      "price": 75.86,
+      "note": "Thesis initiated; monitoring inventory reports and OPEC+ decisions for invalidation."
+    }
+  ]
 }
