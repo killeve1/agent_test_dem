@@ -5269,6 +5269,14 @@
       "price": 76.5,
       "confidence": 0.0,
       "reasoning": "The active long thesis remains fully intact. Price is holding steady at $76.43, well above the $70 invalidation threshold. No invalidation criteria have been triggered: OPEC+ has not increased production quotas, and the API draw (-1.432M barrels) remains in effect pending official EIA weekly inventory data release. With 3 contracts already open and the market consolidating tightly between $76.30 and $76.65, holding is the prudent, risk-conscious choice while awaiting upcoming inventory confirmation."
+    },
+    {
+      "timestamp": "2026-12-16T17:37:35.851285+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 76.98,
+      "confidence": 0.75,
+      "reasoning": "Active long thesis remains intact and profitable with unrealized P&L of +$2,240. CL=F is trading at $77.03, comfortably above the $70 invalidation line. API surprise draw of -1.432M barrels and steady OPEC+ quotas continue to support near-term supply tightness. None of the invalidation criteria have been triggered. With price testing the upper end of the session range ($77.09), holding the existing 3-contract long position is optimal while awaiting official EIA inventory data."
     }
   ],
   "last_trade_at": "2026-12-16T11:33:45.411506+05:30",
