@@ -1,9 +1,9 @@
 {
-  "cash": 61230.00000000012,
-  "position_contracts": 1,
-  "avg_entry_price": 75.86,
-  "avg_confidence": 0.68,
-  "margin_held": 6800.0,
+  "cash": 54430.00000000012,
+  "position_contracts": 2,
+  "avg_entry_price": 76.27000000000001,
+  "avg_confidence": 0.7,
+  "margin_held": 13600.0,
   "realized_pnl": -31969.999999999884,
   "trades": [
     {
@@ -5231,9 +5231,24 @@
         "risk_per_contract": 4578.15,
         "capped_by_max_position": false
       }
+    },
+    {
+      "timestamp": "2026-12-16T08:35:50.188089+05:30",
+      "action": "add",
+      "quantity": 1,
+      "price": 76.68,
+      "confidence": 0.72,
+      "reasoning": "Recent API data confirmed a 1.43M barrel draw and OPEC+ meeting left output unchanged with no 2027 guidance, supporting supply tightness. CL=F is trading at $76.6, above entry and well above the $70 invalidation level, with no sign of inventory build or production increase. Thesis remains intact and appears strengthened, justifying a modest add.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 5948.64,
+        "stop_distance": 4.5825,
+        "risk_per_contract": 4582.5,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-16T05:33:42.391599+05:30",
+  "last_trade_at": "2026-12-16T08:35:50.188083+05:30",
   "day_start_date": "2026-12-16",
   "day_start_equity": 68030.00000000012
 }
