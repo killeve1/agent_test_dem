@@ -1,9 +1,9 @@
 {
-  "cash": 47630.00000000012,
-  "position_contracts": 3,
-  "avg_entry_price": 76.28333333333335,
-  "avg_confidence": 0.6999999999999998,
-  "margin_held": 20400.0,
+  "cash": 40830.00000000012,
+  "position_contracts": 4,
+  "avg_entry_price": 77.09,
+  "avg_confidence": 0.7049999999999998,
+  "margin_held": 27200.0,
   "realized_pnl": -31969.999999999884,
   "trades": [
     {
@@ -5285,9 +5285,24 @@
       "price": 78.44,
       "confidence": null,
       "reasoning": "Current CL=F price is $78.49, well above the $70 invalidation level. No API/EIA build reported yet; the latest API still shows a 1.432M barrel draw. OPEC+ meeting outcomes indicate quotas unchanged, no production increase. Therefore the original thesis of supply constraint remains intact. No new catalyst justifies adding position; holding preserves capital while monitoring upcoming EIA report and OPEC+ decisions."
+    },
+    {
+      "timestamp": "2026-12-17T08:36:47.082321+05:30",
+      "action": "add",
+      "quantity": 1,
+      "price": 79.51,
+      "confidence": 0.72,
+      "reasoning": "Current CL=F price is $79.55, up ~4% on the day and well above the $70 invalidation level. API inventory draw remains confirmed and OPEC+ has left quotas unchanged, indicating continued supply tightness. No reports of a build in US inventories have appeared yet. Thesis appears intact and strengthened by price rise.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 6714.14,
+        "stop_distance": 4.6082,
+        "risk_per_contract": 4608.15,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-16T11:33:45.411506+05:30",
+  "last_trade_at": "2026-12-17T08:36:47.082316+05:30",
   "day_start_date": "2026-12-17",
   "day_start_equity": 75760.00000000007
 }

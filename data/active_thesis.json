@@ -5,7 +5,7 @@
   "monitoring_horizon": "API/EIA weekly inventory report (Dec 18) and OPEC+ meeting outcome (within next 14 days)",
   "entered_at": "2026-12-16T05:33:42.397385+05:30",
   "price_at_entry": 75.86,
-  "last_updated": "2026-12-16T23:36:06.454649+05:30",
+  "last_updated": "2026-12-17T08:36:47.088050+05:30",
   "notes": [
     {
       "timestamp": "2026-12-16T05:33:42.397400+05:30",
@@ -42,6 +42,12 @@
       "action": "hold",
       "price": 78.44,
       "note": "Thesis intact: inventory draw persists, OPEC+ maintains quotas, price strong above $70. Awaiting EIA data (Dec 18) and any OPEC+ announcements."
+    },
+    {
+      "timestamp": "2026-12-17T08:36:47.088041+05:30",
+      "action": "add",
+      "price": 79.51,
+      "note": "Thesis intact and strengthened: price up to $79.55, API draw confirmed, OPEC+ unchanged, no inventory build signals. Monitoring EIA report Dec 18 and any OPEC+ updates."
     }
   ]
 }
