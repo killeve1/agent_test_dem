@@ -5371,6 +5371,22 @@
       "price": 80.51,
       "confidence": null,
       "reasoning": "Current CL=F price is $80.58, well above the $70 invalidation threshold. No public API/EIA report indicates a build; the latest weekly data (Dec 16 release) showed a draw and the upcoming Dec 18 report has not yet shown a build. OPEC+ has not announced any quota increase. Geopolitical risk has increased with reported tanker attacks in the Strait of Hormuz, supporting upside. Therefore the original thesis remains intact and appears strengthened."
+    },
+    {
+      "timestamp": "2026-12-18T20:44:10.141155+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.12,
+      "confidence": 0.85,
+      "reasoning": "Active long thesis is strongly reinforced. Official EIA inventory data confirmed a surprise crude draw of -2.1M barrels (vs. expectations of an 860k build) with Cushing stocks falling 257k barrels, validating the supply tightness thesis. Simultaneously, geopolitical disruption has intensified sharply with Iran striking at least 8 tankers in 24 hours across key export arteries (Fujairah and Basra). CL=F has rallied to $80.95, far above the $70 invalidation threshold. All invalidation criteria remain completely unmet, and OPEC+ maintains strict quota discipline. With our position already at the maximum limit of 5 contracts, we hold to let the profitable trend run."
+    },
+    {
+      "timestamp": "2026-12-18T20:45:47.244839+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.07,
+      "confidence": null,
+      "reasoning": "Current price is $81.11, well above the $70 invalidation threshold. The Dec 18 EIA report confirmed an unexpected inventory draw of -2.1M barrels, and OPEC+ has not announced any production increase. Geopolitical risk from tanker attacks remains elevated. No invalidation criteria have been met, and the thesis is further strengthened. Position is already maxed at 5 contracts, so no additional exposure is taken."
     }
   ],
   "last_trade_at": "2026-12-17T11:34:13.441010+05:30",

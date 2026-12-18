@@ -5,7 +5,7 @@
   "monitoring_horizon": "API/EIA weekly inventory report (Dec 18) and OPEC+ meeting outcome (within next 14 days)",
   "entered_at": "2026-12-16T05:33:42.397385+05:30",
   "price_at_entry": 75.86,
-  "last_updated": "2026-12-18T11:34:20.785061+05:30",
+  "last_updated": "2026-12-18T20:45:47.249613+05:30",
   "notes": [
     {
       "timestamp": "2026-12-16T05:33:42.397400+05:30",
@@ -96,6 +96,18 @@
       "action": "hold",
       "price": 80.51,
       "note": "Thesis remains intact and appears strengthened; price > $70, no inventory build, OPEC+ unchanged, tanker attacks ongoing. Holding maxed\u2011out 5\u2011contract long."
+    },
+    {
+      "timestamp": "2026-12-18T20:44:10.145925+05:30",
+      "action": "hold",
+      "price": 81.12,
+      "note": "Thesis intact and significantly strengthened: Official EIA data confirmed an unexpected crude inventory draw of -2.1M bbl (exceeding expectations), while geopolitical risk escalated with major Iranian drone strikes against eight oil tankers near Fujairah and Basra. CL=F is trading firmly near $80.95, comfortably above the $70 invalidation level. Invalidation criteria remain completely unmet. Position is maxed at 5 contracts; holding full long exposure."
+    },
+    {
+      "timestamp": "2026-12-18T20:45:47.249606+05:30",
+      "action": "hold",
+      "price": 81.07,
+      "note": "Thesis remains intact and strengthened; EIA draw confirmed, OPEC+ still disciplined, price > $70, no invalidation. Holding maxed\u2011out 5\u2011contract long."
     }
   ]
 }
