@@ -5419,6 +5419,14 @@
       "price": 81.05,
       "confidence": null,
       "reasoning": "Current price $81.05 remains well above the $70 invalidation threshold. The Dec 18 EIA report confirmed a significant crude inventory draw, and no OPEC+ production increase has been announced. Ongoing tanker attacks keep geopolitical risk elevated. No invalidation criteria have been met, and the monitoring horizon shows no adverse developments, so the thesis remains intact and arguably strengthened."
+    },
+    {
+      "timestamp": "2026-12-19T11:34:21.202830+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.25,
+      "confidence": null,
+      "reasoning": "Current CL=F price is $81.25, well above the $70 invalidation level. The Dec 18 EIA report confirmed a surprise draw, and no OPEC+ announcement of increased quotas has emerged. The thesis remains intact and appears strengthened."
     }
   ],
   "last_trade_at": "2026-12-17T11:34:13.441010+05:30",
