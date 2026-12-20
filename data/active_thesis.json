@@ -5,14 +5,8 @@
   "monitoring_horizon": "API/EIA weekly inventory report (Dec 18) and OPEC+ meeting outcome (within next 14 days)",
   "entered_at": "2026-12-16T05:33:42.397385+05:30",
   "price_at_entry": 75.86,
-  "last_updated": "2026-12-20T08:33:53.420098+05:30",
+  "last_updated": "2026-12-20T11:34:37.821165+05:30",
   "notes": [
-    {
-      "timestamp": "2026-12-17T17:32:00.572056+05:30",
-      "action": "hold",
-      "price": 80.04,
-      "note": "Thesis intact and strengthened: CL=F has crossed $80.00 ($80.03), comfortably above the $70 invalidation threshold. Geopolitical shipping risk is reinforced by a reported tanker attack off Djibouti. Invalidation criteria remain completely unmet. Position is at maximum capacity (5 contracts); maintaining hold into the Dec 18 EIA report."
-    },
     {
       "timestamp": "2026-12-17T20:38:12.762438+05:30",
       "action": "hold",
@@ -126,6 +120,12 @@
       "action": "hold",
       "price": 81.25,
       "note": "Thesis still intact; price robust, inventory draw confirmed, OPEC+ disciplined, no invalidation criteria met."
+    },
+    {
+      "timestamp": "2026-12-20T11:34:37.821156+05:30",
+      "action": "hold",
+      "price": 80.69,
+      "note": "Thesis still intact: price above $70, inventory draw confirmed, OPEC+ unchanged, geopolitical risk ongoing. No invalidation observed."
     }
   ]
 }
