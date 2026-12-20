@@ -5,14 +5,8 @@
   "monitoring_horizon": "API/EIA weekly inventory report (Dec 18) and OPEC+ meeting outcome (within next 14 days)",
   "entered_at": "2026-12-16T05:33:42.397385+05:30",
   "price_at_entry": 75.86,
-  "last_updated": "2026-12-20T17:35:29.446456+05:30",
+  "last_updated": "2026-12-20T20:39:23.312561+05:30",
   "notes": [
-    {
-      "timestamp": "2026-12-18T05:37:46.395674+05:30",
-      "action": "hold",
-      "price": 80.45,
-      "note": "Thesis remains intact; price above $70, no inventory build, OPEC+ still disciplined. Awaiting Dec 18 EIA report and OPEC+ meeting outcome."
-    },
     {
       "timestamp": "2026-12-18T08:34:48.543222+05:30",
       "action": "hold",
@@ -126,6 +120,12 @@
       "action": "hold",
       "price": 80.69,
       "note": "Thesis intact: CL=F trades solidly at $80.69, far above the $70 invalidation threshold. EIA inventory draw confirmed, OPEC+ quota discipline holds, and geopolitical risk persists. Invalidation criteria remain completely unmet. Position is maxed at 5 contracts; maintaining hold."
+    },
+    {
+      "timestamp": "2026-12-20T20:39:23.312549+05:30",
+      "action": "hold",
+      "price": 80.69,
+      "note": "Thesis intact: price robust above $70, inventory draw confirmed, OPEC+ disciplined, geopolitical risk persists. No invalidation criteria met."
     }
   ]
 }
