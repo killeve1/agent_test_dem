@@ -5499,6 +5499,14 @@
       "price": 80.69,
       "confidence": 0.8,
       "reasoning": "Active long thesis remains intact and strengthened. CL=F is trading stably at $80.69, well above the $70 invalidation threshold. The EIA weekly report confirmed an inventory draw (-2.1M bbl), OPEC+ maintains production discipline, and geopolitical risk from Iranian drone/missile strikes on maritime shipping in and beyond the Strait of Hormuz continues to provide significant upside supply support. No invalidation criteria have been triggered. The fund already holds the maximum position limit of 5 contracts; maintaining a hold."
+    },
+    {
+      "timestamp": "2026-12-20T17:35:29.442700+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 80.69,
+      "confidence": 0.75,
+      "reasoning": "The active bullish thesis remains fully intact. CL=F is trading at $80.69, well above our $70 invalidation threshold. All core thesis pillars remain solid: the Dec 18 EIA report confirmed an unexpected crude inventory draw (-2.1M bbl), OPEC+ quota discipline remains in effect with no quota hikes announced, and Middle East maritime shipping/geopolitical risks continue to support prices. Invalidation criteria are completely unmet. With our position already at the portfolio limit of 5 contracts, maintaining hold is the appropriate disciplined action."
     }
   ],
   "last_trade_at": "2026-12-17T11:34:13.441010+05:30",
