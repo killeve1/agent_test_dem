@@ -5491,6 +5491,14 @@
       "price": 80.69,
       "confidence": null,
       "reasoning": "Current CL=F price is $80.69, well above the $70 invalidation threshold. No API/EIA inventory build has been reported; the next API report (due Dec 22) is pending, and recent EIA data confirmed a draw. OPEC+ meetings have produced statements of maintaining quotas, with no increase announced. Geopolitical risk from tanker attacks persists. Thus the original thesis remains intact (still supported). No invalidation criteria met, so we continue to hold the maxed\u2011out 5\u2011contract long position."
+    },
+    {
+      "timestamp": "2026-12-20T14:32:05.598760+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 80.69,
+      "confidence": 0.8,
+      "reasoning": "Active long thesis remains intact and strengthened. CL=F is trading stably at $80.69, well above the $70 invalidation threshold. The EIA weekly report confirmed an inventory draw (-2.1M bbl), OPEC+ maintains production discipline, and geopolitical risk from Iranian drone/missile strikes on maritime shipping in and beyond the Strait of Hormuz continues to provide significant upside supply support. No invalidation criteria have been triggered. The fund already holds the maximum position limit of 5 contracts; maintaining a hold."
     }
   ],
   "last_trade_at": "2026-12-17T11:34:13.441010+05:30",
