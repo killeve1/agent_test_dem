@@ -1,10 +1,17 @@
 {
-  "active": false,
-  "catalyst": null,
-  "invalidation_criteria": null,
-  "monitoring_horizon": null,
-  "entered_at": null,
-  "price_at_entry": null,
-  "last_updated": null,
-  "notes": []
+  "active": true,
+  "catalyst": "Escalating Iran/Houthi attacks on shipping in the Strait of Hormuz, restricting crude flow and raising risk premiums",
+  "invalidation_criteria": "OPEC+ announces a significant output increase or official reports show Hormuz tanker traffic returning to pre\u2011conflict levels",
+  "monitoring_horizon": "Weekly shipping traffic reports (next 2\u20113 weeks) and the OPEC+ policy meeting scheduled for early January 2027",
+  "entered_at": "2026-12-21T11:39:09.415982+05:30",
+  "price_at_entry": 81.01,
+  "last_updated": "2026-12-21T11:39:09.415982+05:30",
+  "notes": [
+    {
+      "timestamp": "2026-12-21T11:39:09.416020+05:30",
+      "action": "open_long",
+      "price": 81.01,
+      "note": "Thesis intact: Hormuz remains a bottleneck; no offsetting supply increase announced."
+    }
+  ]
 }

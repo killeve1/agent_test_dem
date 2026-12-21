@@ -1,9 +1,9 @@
 {
-  "cash": 83180.00000000012,
-  "position_contracts": 0,
-  "avg_entry_price": 0.0,
-  "avg_confidence": 0.0,
-  "margin_held": 0.0,
+  "cash": 76380.00000000012,
+  "position_contracts": 1,
+  "avg_entry_price": 81.01,
+  "avg_confidence": 0.71,
+  "margin_held": 6800.0,
   "realized_pnl": -16819.999999999876,
   "trades": [
     {
@@ -5671,9 +5671,24 @@
       "price": 81.12,
       "confidence": null,
       "reasoning": "Current CL=F price is flat at $81.1 with minimal intraday movement. Recent news highlights ongoing but limited tanker attacks and shuttle\u2011shipping adaptations, suggesting the market has already priced in a risk premium; no new surprise catalyst or imminent supply shock is evident. With no clear trigger and confidence below the required 0.65, preserving capital is prudent."
+    },
+    {
+      "timestamp": "2026-12-21T11:39:09.411983+05:30",
+      "action": "open_long",
+      "quantity": 1,
+      "price": 81.01,
+      "confidence": 0.71,
+      "reasoning": "Recent Reuters\u2011cited attacks have lifted eight tankers in 24\u202fh \u2013 the highest since the war began \u2013 and Brent remains around $81, well below the $90\u2011plus levels seen during previous Hormuz disruptions. The price drop suggests the market has not fully priced the ongoing supply risk, offering asymmetric upside if the disruption persists.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 7086.94,
+        "stop_distance": 3.9954,
+        "risk_per_contract": 3995.4,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-20T23:37:40.917915+05:30",
+  "last_trade_at": "2026-12-21T11:39:09.411978+05:30",
   "day_start_date": "2026-12-21",
   "day_start_equity": 83180.00000000012
 }
