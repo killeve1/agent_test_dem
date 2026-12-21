@@ -1,9 +1,9 @@
 {
-  "cash": 62780.00000000012,
-  "position_contracts": 3,
-  "avg_entry_price": 80.99,
-  "avg_confidence": 0.7033333333333333,
-  "margin_held": 20400.0,
+  "cash": 55980.00000000012,
+  "position_contracts": 4,
+  "avg_entry_price": 81.03,
+  "avg_confidence": 0.715,
+  "margin_held": 27200.0,
   "realized_pnl": -16819.999999999876,
   "trades": [
     {
@@ -5724,9 +5724,24 @@
         "risk_per_contract": 4108.95,
         "capped_by_max_position": false
       }
+    },
+    {
+      "timestamp": "2026-12-21T23:35:43.803877+05:30",
+      "action": "add",
+      "quantity": 1,
+      "price": 81.15,
+      "confidence": 0.75,
+      "reasoning": "Latest news confirms continued attacks on Hormuz shipping and traffic remains ~80% below pre\u2011conflict levels; OPEC+ has not announced any output increase and the early\u2011January meeting has not occurred. Price has risen modestly to $81.28, indicating market is still pricing in the disruption. Thesis remains intact and strengthened, warranting additional exposure.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 7529.4,
+        "stop_distance": 4.1132,
+        "risk_per_contract": 4113.15,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-21T20:33:25.791605+05:30",
+  "last_trade_at": "2026-12-21T23:35:43.803873+05:30",
   "day_start_date": "2026-12-21",
   "day_start_equity": 83180.00000000012
 }
