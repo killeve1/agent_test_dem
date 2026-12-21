@@ -1,9 +1,9 @@
 {
-  "cash": 76380.00000000012,
-  "position_contracts": 1,
-  "avg_entry_price": 81.01,
-  "avg_confidence": 0.71,
-  "margin_held": 6800.0,
+  "cash": 69580.00000000012,
+  "position_contracts": 2,
+  "avg_entry_price": 80.69,
+  "avg_confidence": 0.705,
+  "margin_held": 13600.0,
   "realized_pnl": -16819.999999999876,
   "trades": [
     {
@@ -5686,9 +5686,24 @@
         "risk_per_contract": 3995.4,
         "capped_by_max_position": false
       }
+    },
+    {
+      "timestamp": "2026-12-21T14:48:35.161228+05:30",
+      "action": "add",
+      "quantity": 1,
+      "price": 80.37,
+      "confidence": 0.7,
+      "reasoning": "Recent Reuters\u2011reported escalation (Dec 17) of Iranian attacks on tankers in the Strait of Hormuz and continued below\u2011normal traffic confirm the supply disruption catalyst. No OPEC+ output increase has been announced and the upcoming early\u2011January 2027 meeting has not signaled relief. Price has slipped to $80.41, below the entry $81.01, suggesting the risk premium is not fully priced in yet, providing an entry window.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 6933.36,
+        "stop_distance": 4.0596,
+        "risk_per_contract": 4059.6,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-21T11:39:09.411978+05:30",
+  "last_trade_at": "2026-12-21T14:48:35.161222+05:30",
   "day_start_date": "2026-12-21",
   "day_start_equity": 83180.00000000012
 }

@@ -5,13 +5,19 @@
   "monitoring_horizon": "Weekly shipping traffic reports (next 2\u20113 weeks) and the OPEC+ policy meeting scheduled for early January 2027",
   "entered_at": "2026-12-21T11:39:09.415982+05:30",
   "price_at_entry": 81.01,
-  "last_updated": "2026-12-21T11:39:09.415982+05:30",
+  "last_updated": "2026-12-21T14:48:35.167894+05:30",
   "notes": [
     {
       "timestamp": "2026-12-21T11:39:09.416020+05:30",
       "action": "open_long",
       "price": 81.01,
       "note": "Thesis intact: Hormuz remains a bottleneck; no offsetting supply increase announced."
+    },
+    {
+      "timestamp": "2026-12-21T14:48:35.167886+05:30",
+      "action": "add",
+      "price": 80.37,
+      "note": "Thesis intact and reinforced: latest attacks keep Hormuz bottleneck active; OPEC+ still silent on output increase; shipping traffic remains well below pre\u2011conflict levels."
     }
   ]
 }
