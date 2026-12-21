@@ -5,7 +5,7 @@
   "monitoring_horizon": "Weekly shipping traffic reports (next 2\u20113 weeks) and the OPEC+ policy meeting scheduled for early January 2027",
   "entered_at": "2026-12-21T11:39:09.415982+05:30",
   "price_at_entry": 81.01,
-  "last_updated": "2026-12-21T23:35:43.808031+05:30",
+  "last_updated": "2026-12-22T02:35:42.304977+05:30",
   "notes": [
     {
       "timestamp": "2026-12-21T11:39:09.416020+05:30",
@@ -36,6 +36,18 @@
       "action": "add",
       "price": 81.15,
       "note": "Thesis intact and reinforced: attacks persist, traffic still down, OPEC+ silent; no invalidation evidence."
+    },
+    {
+      "timestamp": "2026-12-22T02:32:27.045507+05:30",
+      "action": "hold",
+      "price": 81.71,
+      "note": "Thesis intact and strengthened: Hormuz attacks hit weekly record (13 vessels struck), flows remain at 68% of normal with STS hubs under threat, and OPEC+ policy remains locked without quota increases. Holding 4 contracts."
+    },
+    {
+      "timestamp": "2026-12-22T02:35:42.304968+05:30",
+      "action": "hold",
+      "price": 81.74,
+      "note": "Thesis intact and strengthened: attacks persist, traffic still well below pre\u2011conflict levels, OPEC+ silent on output. No invalidation evidence."
     }
   ]
 }
