@@ -1,9 +1,9 @@
 {
-  "cash": 69580.00000000012,
-  "position_contracts": 2,
-  "avg_entry_price": 80.69,
-  "avg_confidence": 0.705,
-  "margin_held": 13600.0,
+  "cash": 62780.00000000012,
+  "position_contracts": 3,
+  "avg_entry_price": 80.99,
+  "avg_confidence": 0.7033333333333333,
+  "margin_held": 20400.0,
   "realized_pnl": -16819.999999999876,
   "trades": [
     {
@@ -5709,9 +5709,24 @@
       "price": 80.85,
       "confidence": 0.0,
       "reasoning": "Re-evaluated active thesis: Neither invalidation criterion has materialized. OPEC+ has explicitly deferred setting new output quotas pending security resolution, and Hormuz maritime traffic remains severely impaired following repeated tanker strikes and geographical expansion of Iranian drone/missile activity. Position is 2 contracts with an average entry of $80.69, currently in profit at ~$80.86-80.91. Since an addition was already executed on the earlier dip to $80.37, maintaining the current allocation is prudent while monitoring upcoming shipping AIS reports and OPEC+ policy posture."
+    },
+    {
+      "timestamp": "2026-12-21T20:33:25.791611+05:30",
+      "action": "add",
+      "quantity": 1,
+      "price": 81.59,
+      "confidence": 0.7,
+      "reasoning": "Recent reports (UKMTO, Dec 12) show Strait of Hormuz traffic remains ~80% below pre\u2011conflict levels and multiple Iranian/Houthi attacks continue. No OPEC+ output increase announced, and the OPEC+ meeting is still weeks away. Price has risen from the low of $80.19 to $81.62, indicating the market is still absorbing the supply risk. Thesis remains intact and appears strengthened, justifying a moderate confidence add.",
+      "sizing_detail": {
+        "quantity": 1,
+        "risk_dollars": 7138.32,
+        "stop_distance": 4.109,
+        "risk_per_contract": 4108.95,
+        "capped_by_max_position": false
+      }
     }
   ],
-  "last_trade_at": "2026-12-21T14:48:35.161222+05:30",
+  "last_trade_at": "2026-12-21T20:33:25.791605+05:30",
   "day_start_date": "2026-12-21",
   "day_start_equity": 83180.00000000012
 }
