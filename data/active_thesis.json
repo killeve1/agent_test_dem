@@ -1,11 +1,11 @@
 {
   "active": true,
   "catalyst": "Escalating Iran/Houthi attacks on shipping in the Strait of Hormuz, restricting crude flow and raising risk premiums",
-  "invalidation_criteria": "OPEC+ announces a significant output increase or official reports show Hormuz tanker traffic returning to pre\u2011conflict levels",
+  "invalidation_criteria": "OPEC+ announces a significant output increase or official reports show Hormuz tanker traffic returning to pre-conflict levels",
   "monitoring_horizon": "Weekly shipping traffic reports (next 2\u20113 weeks) and the OPEC+ policy meeting scheduled for early January 2027",
   "entered_at": "2026-12-21T11:39:09.415982+05:30",
   "price_at_entry": 81.01,
-  "last_updated": "2026-12-22T02:35:42.304977+05:30",
+  "last_updated": "2026-12-22T05:41:02.050118+05:30",
   "notes": [
     {
       "timestamp": "2026-12-21T11:39:09.416020+05:30",
@@ -47,6 +47,12 @@
       "timestamp": "2026-12-22T02:35:42.304968+05:30",
       "action": "hold",
       "price": 81.74,
+      "note": "Thesis intact and strengthened: attacks persist, traffic still well below pre\u2011conflict levels, OPEC+ silent on output. No invalidation evidence."
+    },
+    {
+      "timestamp": "2026-12-22T05:41:02.050111+05:30",
+      "action": "add",
+      "price": 81.8,
       "note": "Thesis intact and strengthened: attacks persist, traffic still well below pre\u2011conflict levels, OPEC+ silent on output. No invalidation evidence."
     }
   ]
