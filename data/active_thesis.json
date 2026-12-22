@@ -5,7 +5,7 @@
   "monitoring_horizon": "Weekly shipping traffic reports (next 2\u20113 weeks) and the OPEC+ policy meeting scheduled for early January 2027",
   "entered_at": "2026-12-21T11:39:09.415982+05:30",
   "price_at_entry": 81.01,
-  "last_updated": "2026-12-22T14:43:33.458493+05:30",
+  "last_updated": "2026-12-22T17:41:52.377982+05:30",
   "notes": [
     {
       "timestamp": "2026-12-21T11:39:09.416020+05:30",
@@ -66,6 +66,12 @@
       "action": "hold",
       "price": 82.23,
       "note": "Thesis intact and strengthened: attacks persist, traffic still severely curtailed, OPEC+ silent. No invalidation evidence."
+    },
+    {
+      "timestamp": "2026-12-22T17:41:52.377970+05:30",
+      "action": "hold",
+      "price": 82.74,
+      "note": "Thesis intact and reinforced: IRGC reports two additional tankers hit naval mines in eastern and western Hormuz, plus UKMTO confirmed projectile strike near Sohar. Chokepoint and STS disruptions continue with zero OPEC+ offsetting supply. Holding maximum 5-contract position."
     }
   ]
 }
