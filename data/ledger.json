@@ -1,10 +1,10 @@
 {
-  "cash": 49180.00000000012,
-  "position_contracts": 5,
-  "avg_entry_price": 81.184,
-  "avg_confidence": 0.712,
-  "margin_held": 34000.0,
-  "realized_pnl": -16819.999999999876,
+  "cash": 97510.00000000012,
+  "position_contracts": 0,
+  "avg_entry_price": 0.0,
+  "avg_confidence": 0.0,
+  "margin_held": 0.0,
+  "realized_pnl": -2489.999999999878,
   "trades": [
     {
       "timestamp": "2026-09-12T14:50:56.021177+05:30",
@@ -5794,9 +5794,95 @@
       "price": 82.74,
       "confidence": 0.85,
       "reasoning": "Re-evaluating active thesis: Invalidation criteria remain completely unmet. Fresh reports confirm that two more tankers have struck naval mines in eastern and western Strait of Hormuz transiting unauthorized routes, with one suffering an intense blaze, alongside an independent UKMTO report of a tanker struck by a projectile near Sohar, Oman. Regional shipping transit remains severely depressed (~65-80% below normal) and risk premiums are expanding into key offshore STS zones. OPEC+ has made no moves to raise quotas. The position is at the maximum limit of 5 contracts with an average entry of $81.18 and current price at $82.74 (+1.92% gain, unrealized P&L +$7,780). Holding maximum long position."
+    },
+    {
+      "timestamp": "2026-12-22T20:35:46.757431+05:30",
+      "action": "close",
+      "quantity": 5,
+      "price": 84.05,
+      "confidence": null,
+      "reasoning": "Thesis invalidated: OPEC+ announced a significant output increase (188k bpd) in a recent decision, meeting the invalidation criteria. No evidence of Hormuz traffic normalization yet, but the output increase reduces the supply shock premise.",
+      "realized_pnl": 14330.0,
+      "closed_thesis": {
+        "active": true,
+        "catalyst": "Escalating Iran/Houthi attacks on shipping in the Strait of Hormuz, restricting crude flow and raising risk premiums",
+        "invalidation_criteria": "OPEC+ announces a significant output increase or official reports show Hormuz tanker traffic returning to pre-conflict levels",
+        "monitoring_horizon": "Weekly shipping traffic reports (next 2\u20113 weeks) and the OPEC+ policy meeting scheduled for early January 2027",
+        "entered_at": "2026-12-21T11:39:09.415982+05:30",
+        "price_at_entry": 81.01,
+        "last_updated": "2026-12-22T17:41:52.377982+05:30",
+        "notes": [
+          {
+            "timestamp": "2026-12-21T11:39:09.416020+05:30",
+            "action": "open_long",
+            "price": 81.01,
+            "note": "Thesis intact: Hormuz remains a bottleneck; no offsetting supply increase announced."
+          },
+          {
+            "timestamp": "2026-12-21T14:48:35.167886+05:30",
+            "action": "add",
+            "price": 80.37,
+            "note": "Thesis intact and reinforced: latest attacks keep Hormuz bottleneck active; OPEC+ still silent on output increase; shipping traffic remains well below pre\u2011conflict levels."
+          },
+          {
+            "timestamp": "2026-12-21T17:34:13.797049+05:30",
+            "action": "hold",
+            "price": 80.85,
+            "note": "Thesis intact and reinforced: Hormuz maritime transit remains heavily disrupted with no normalization in tanker flows, and OPEC+ confirms no quota increases until export security stabilizes. Holding 2 contracts."
+          },
+          {
+            "timestamp": "2026-12-21T20:33:25.798109+05:30",
+            "action": "add",
+            "price": 81.59,
+            "note": "Thesis intact and strengthened: Hormuz traffic still down ~80% and attacks continue; no OPEC+ output increase announced."
+          },
+          {
+            "timestamp": "2026-12-21T23:35:43.808024+05:30",
+            "action": "add",
+            "price": 81.15,
+            "note": "Thesis intact and reinforced: attacks persist, traffic still down, OPEC+ silent; no invalidation evidence."
+          },
+          {
+            "timestamp": "2026-12-22T02:32:27.045507+05:30",
+            "action": "hold",
+            "price": 81.71,
+            "note": "Thesis intact and strengthened: Hormuz attacks hit weekly record (13 vessels struck), flows remain at 68% of normal with STS hubs under threat, and OPEC+ policy remains locked without quota increases. Holding 4 contracts."
+          },
+          {
+            "timestamp": "2026-12-22T02:35:42.304968+05:30",
+            "action": "hold",
+            "price": 81.74,
+            "note": "Thesis intact and strengthened: attacks persist, traffic still well below pre\u2011conflict levels, OPEC+ silent on output. No invalidation evidence."
+          },
+          {
+            "timestamp": "2026-12-22T05:41:02.050111+05:30",
+            "action": "add",
+            "price": 81.8,
+            "note": "Thesis intact and strengthened: attacks persist, traffic still well below pre\u2011conflict levels, OPEC+ silent on output. No invalidation evidence."
+          },
+          {
+            "timestamp": "2026-12-22T11:39:13.847980+05:30",
+            "action": "hold",
+            "price": 81.4,
+            "note": "Thesis intact and supported: Hormuz attacks remain at record highs, shipping flows severely curtailed, and OPEC+ output policy remains unchanged with no quotas raised. Invalidation criteria unmet. Holding maximum 5-contract position."
+          },
+          {
+            "timestamp": "2026-12-22T14:43:33.458484+05:30",
+            "action": "hold",
+            "price": 82.23,
+            "note": "Thesis intact and strengthened: attacks persist, traffic still severely curtailed, OPEC+ silent. No invalidation evidence."
+          },
+          {
+            "timestamp": "2026-12-22T17:41:52.377970+05:30",
+            "action": "hold",
+            "price": 82.74,
+            "note": "Thesis intact and reinforced: IRGC reports two additional tankers hit naval mines in eastern and western Hormuz, plus UKMTO confirmed projectile strike near Sohar. Chokepoint and STS disruptions continue with zero OPEC+ offsetting supply. Holding maximum 5-contract position."
+          }
+        ]
+      }
     }
   ],
-  "last_trade_at": "2026-12-22T05:41:02.045026+05:30",
+  "last_trade_at": "2026-12-22T20:35:46.757429+05:30",
   "day_start_date": "2026-12-22",
   "day_start_equity": 85780.00000000015
 }
