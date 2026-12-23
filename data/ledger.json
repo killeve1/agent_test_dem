@@ -5928,6 +5928,22 @@
       "price": 81.07,
       "confidence": null,
       "reasoning": "Current oil price is down 3% to $81.17, driven by recent US inventory build and no concrete supply shock. While DBS warns that an Iran escalation could push Brent to $110+, the risk remains speculative with no immediate trigger. OPEC+ has delayed decisions, adding uncertainty but not an actionable supply cut. Given the lack of a clear, near\u2011term catalyst and our capital preservation mandate, confidence in a profitable entry is below the 0.65 threshold. Holding cash preserves capital while we await a more definitive supply disruption."
+    },
+    {
+      "timestamp": "2026-12-23T23:38:29.741665+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.38,
+      "confidence": 0.3,
+      "reasoning": "Staying flat in cash. While geopolitical headlines regarding Middle East tanker strikes drove a brief spike to $85.08 on Dec 22, the move is actively fading, with WTI dropping over 3.8% down to $81.34. The latest EIA report showed bearish broad-based inventory builds across crude (+0.8M bbl), gasoline (+0.9M bbl), and distillates (+1.7M bbl). Furthermore, Gulf crude export flows have proven resilient despite regional tensions. Risk-reward for entering a long position here is poor without a confirmed physical supply disruption. Capital preservation remains priority."
+    },
+    {
+      "timestamp": "2026-12-23T23:45:28.041620+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.52,
+      "confidence": null,
+      "reasoning": "Recent Reuters reports indicate renewed Middle East tanker attacks, but price has already retreated from a recent high of $85 to $81.5, suggesting the risk premium may be priced in. No clear new catalyst or official statement indicates further supply shock, and the market is currently choppy. Confidence in a directional move is below the required 0.65, so we stay flat."
     }
   ],
   "last_trade_at": "2026-12-22T20:35:46.757429+05:30",
