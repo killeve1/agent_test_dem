@@ -5960,6 +5960,14 @@
       "price": 81.19,
       "confidence": null,
       "reasoning": "Current CL futures are at $81.19, down ~3% from recent highs, with a downtrend over the past 12 hours. Recent news about attacks on Hormuz was resolved, leading to price decline, and there are no fresh supply\u2011disruption catalysts. OPEC+ has signaled steady output with no imminent policy change. Given the lack of a clear upside catalyst and the recent price weakness, confidence in any new long entry is below the required threshold; therefore I stay flat."
+    },
+    {
+      "timestamp": "2026-12-24T08:35:10.173309+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.05,
+      "confidence": null,
+      "reasoning": "Recent news reports fresh tanker attacks in the Strait of Hormuz have revived supply concerns, but WTI CL=F is currently at $81.05 after a 3.3% daily decline and sits near the lower end of the 1\u2011day range (80.63\u201183.88). The price pull\u2011back suggests the market may have already priced in the heightened risk, and the evidence is not strong enough to exceed the 0.65 confidence threshold for a new long entry."
     }
   ],
   "last_trade_at": "2026-12-22T20:35:46.757429+05:30",
