@@ -5984,6 +5984,14 @@
       "price": 80.93,
       "confidence": 0.2,
       "reasoning": "Portfolio remains flat in cash. Following the recent rally toward $85, WTI crude declined sharply (-3.4% over the last 24h to ~$80.84\u2013$80.94) driven by geopolitical de-escalation after US statements indicated no immediate plans for military action against Iran, combined with an unexpected build in weekly EIA crude inventories and Kpler data showing Middle East export flows recovering near 23M bpd. Without an imminent, confirmed supply disruption and with prevailing bearish momentum and macroeconomic surplus forecasts, risk-reward does not support entering a long position. Capital preservation remains the priority; maintaining defensive cash position."
+    },
+    {
+      "timestamp": "2026-12-24T17:47:12.785172+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 81.08,
+      "confidence": null,
+      "reasoning": "Current market shows mixed signals: recent Fujairah tanker attacks boosted Brent modestly, but WTI remains near $81 with no clear upward trend; US inventory draw and political statements offset the disruption. No high-conviction, asymmetric catalyst identified, and confidence in a directional move is below the 0.65 threshold. Maintaining cash preserves capital."
     }
   ],
   "last_trade_at": "2026-12-22T20:35:46.757429+05:30",
