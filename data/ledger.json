@@ -5992,6 +5992,14 @@
       "price": 81.08,
       "confidence": null,
       "reasoning": "Current market shows mixed signals: recent Fujairah tanker attacks boosted Brent modestly, but WTI remains near $81 with no clear upward trend; US inventory draw and political statements offset the disruption. No high-conviction, asymmetric catalyst identified, and confidence in a directional move is below the 0.65 threshold. Maintaining cash preserves capital."
+    },
+    {
+      "timestamp": "2026-12-24T20:33:53.319750+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 80.65,
+      "confidence": null,
+      "reasoning": "Current CL=F price is flat around $80.6 after a 3% drop following President Trump's statement that no immediate US action against Iran is planned. The recent de\u2011escalation and a reported 828k\u2011barrel rise in U.S. crude inventories are bearish, while ongoing Hormuz bottlenecks and regional attacks provide only a modest floor. Confidence in an asymmetric upside is below the 0.65 threshold, so the prudent choice is to stay flat and monitor future developments."
     }
   ],
   "last_trade_at": "2026-12-22T20:35:46.757429+05:30",
