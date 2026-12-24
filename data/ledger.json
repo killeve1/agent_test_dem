@@ -5968,6 +5968,14 @@
       "price": 81.05,
       "confidence": null,
       "reasoning": "Recent news reports fresh tanker attacks in the Strait of Hormuz have revived supply concerns, but WTI CL=F is currently at $81.05 after a 3.3% daily decline and sits near the lower end of the 1\u2011day range (80.63\u201183.88). The price pull\u2011back suggests the market may have already priced in the heightened risk, and the evidence is not strong enough to exceed the 0.65 confidence threshold for a new long entry."
+    },
+    {
+      "timestamp": "2026-12-24T11:37:49.884408+05:30",
+      "action": "hold",
+      "quantity": 0,
+      "price": 80.7,
+      "confidence": null,
+      "reasoning": "Current WTI price is $80.69, down ~3.5% today despite recent Houthi attacks on Saudi refineries. The price action suggests the market has already priced in the risk premium, and there is insufficient confidence (>0.65) that a further upside will materialize. With no active thesis and ambiguous catalyst impact, staying flat aligns with the capital preservation mandate."
     }
   ],
   "last_trade_at": "2026-12-22T20:35:46.757429+05:30",
